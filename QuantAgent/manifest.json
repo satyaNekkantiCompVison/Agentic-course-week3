@@ -1,0 +1,22 @@
+{  
+  "manifest_version": 3,  
+  "name": "QuantGPT Lite — AI Portfolio Agent",  
+  "version": "1.0",  
+  "description": "Agentic AI that suggests the right time to buy large-cap stocks using multi-tool reasoning.",  
+  "permissions": ["storage"],  
+  "host_permissions": [  
+    "https://query1.finance.yahoo.com/*",  
+    "https://query2.finance.yahoo.com/*",  
+    "https://news.google.com/*",  
+    "https://generativelanguage.googleapis.com/*"  
+  ],  
+  "action": {  
+    "default_popup": "popup.html",  
+    "default_title": "QuantGPT Agent"  
+  },  
+  "icons": {  
+    "16": "icon.png",  
+    "48": "icon.png",  
+    "128": "icon.png"  
+  }  
+}  

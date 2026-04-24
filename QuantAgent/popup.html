@@ -1,0 +1,48 @@
+<!DOCTYPE html>  
+<html>  
+<head>  
+  <meta charset="UTF-8">  
+  <link rel="stylesheet" href="styles.css">  
+</head>  
+<body>  
+  <div class="container">  
+    <header>  
+      <h1>🤖 QuantGPT Lite</h1>  
+      <p class="subtitle">Large-Cap Portfolio AI Agent</p>  
+    </header>  
+  
+    <div class="api-key-section">  
+      <input type="password" id="apiKey" placeholder="Paste Gemini API Key (stored locally)" />  
+      <button id="saveKey">Save</button>  
+    </div>  
+
+    <div class="model-select-section" id="modelSection" style="display:none;">
+      <label for="modelSelect">Model:</label>
+      <select id="modelSelect"></select>
+      <button id="loadModels">🔄 Load Models</button>
+    </div>
+      <button class="example">Should I add HDFCBANK.NS to my large-cap portfolio now?</button>  
+      <button class="example">Analyze TCS.NS for long-term investment</button>  
+    </div>  
+  
+    <div class="input-area">  
+      <textarea id="query" placeholder="Ask about any large-cap stock..."></textarea>  
+      <button id="runAgent">🚀 Run Agent</button>  
+    </div>  
+  
+    <div id="reasoningChain" class="reasoning-chain"></div>  
+  
+    <div id="finalVerdict" class="final-verdict hidden"></div>
+
+    <div id="exportSection" class="export-section hidden">
+      <button id="copyLogs">📋 Copy Logs</button>
+      <button id="downloadLogs">⬇️ Download Logs</button>
+    </div>  
+  </div>  
+  
+  <script src="tools.js"></script>  
+  <script src="llm.js"></script>  
+  <script src="agent.js"></script>  
+  <script src="popup.js"></script>  
+</body>  
+</html>  
